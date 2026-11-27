@@ -1,0 +1,44 @@
+name: Feature request
+description: Suggest an idea or an improvement for the bot
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. Keep in mind this bot stays focused on one job: turning videos into sound stickers.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: What is hard, annoying, or impossible to do today without this feature?
+      placeholder: When I send a video that is longer than 6 seconds, I cannot tell which part will be kept...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What do you suggest?
+      description: Describe the feature or change you would like to see.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the bot?
+      options:
+        - Sticker conversion (video, sound, trimming)
+        - Commands and bot replies
+        - A new bot text language
+        - Setup wizard or terminal display
+        - Documentation
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered
+      description: Any other way you tried, or any workaround you use now.
+    validations:
+      required: false

@@ -1,0 +1,58 @@
+name: Bug report
+description: Something the bot does wrong, or something that crashes
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. The more detail you give, the faster it gets fixed.
+        Never paste your `config.json`, your `auth` folder contents, or any session keys here.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected the bot to do instead.
+      placeholder: I sent a silent video with /stickerwithoutsound and...
+    validations:
+      required: true
+  - type: dropdown
+    id: flow
+    attributes:
+      label: Which part of the bot?
+      options:
+        - "/soundsticker (video with sound)"
+        - "/stickerwithoutsound (silent video, two steps)"
+        - Welcome message or reminder
+        - Setup wizard or connecting (QR / pairing code)
+        - Terminal panel or log
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps, in order, so someone else can make the same thing happen.
+      placeholder: |
+        1. Start the bot with npm start
+        2. Send a video that is ... seconds long
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Terminal log
+      description: Paste the log lines from the terminal around the time it happened. Remove phone numbers first.
+      render: text
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: Your setup
+      description: Operating system and Node.js version (run `node -v`).
+      placeholder: Windows 10, Node v20.11.0
+    validations:
+      required: true

@@ -1,0 +1,7 @@
+node_modules/
+auth/
+config.json
+*.log
+.DS_Store
+data/
+auth-zaileys/
