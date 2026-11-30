@@ -57,6 +57,7 @@
 <table width="100%">
 <colgroup><col width="35%"><col width="65%"></colgroup>
 <tr><td>🎬 <strong>Two commands, that's it</strong></td><td><code>/soundsticker</code> + <code>/stickerwithoutsound</code></td></tr>
+  <tr><td>🔗 <strong>Link in, sticker out</strong></td><td>Send a TikTok/YouTube/Facebook/Instagram link, the video's own sound becomes the sticker</td></tr>
 <tr><td>🎙️ <strong>Two-step flow</strong></td><td>Silent video, the bot asks for a voice note or audio</td></tr>
 <tr><td>✂️ <strong>Smart sync</strong></td><td>Follows the shorter side, max 6 seconds</td></tr>
 <tr><td>🧙 <strong>4-step wizard</strong></td><td>One-time setup in the terminal, saved</td></tr>
@@ -79,7 +80,9 @@
 
 ```bash
 $ git clone https://github.com/Xsrazydotdev/WhatsApp-SoundSticker-bot.git
-$ cd WhatsApp-SoundSticker-bot
+# WhatsApp SoundSticker Bot
+
+> Turunan Apache-2.0 dari repo ini. Tambahan di atas kode asli: **stiker dari link** (TikTok/YouTube/Facebook/Instagram) lewat yt-dlp, plus ladder ukuran stiker yang berhenti di bawah 500 KB.
 $ npm start
 # first run: installs everything, then the setup wizard runs
 # later runs: connects right away with the saved session

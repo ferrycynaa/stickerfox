@@ -66,6 +66,24 @@ Aturan mainnya:
 4. Bar hitam atau putih di tepi video dipotong otomatis sebelum diproses.
 5. Tips kualitas: kirim video sebagai Dokumen (lampirkan, lalu pilih Dokumen) supaya WhatsApp tidak mengompres videonya dan hasil stiker tetap tajam. Bot menerima video biasa maupun video yang dikirim sebagai dokumen.
 
+## Stiker dari Link (TikTok, YouTube, Facebook, Instagram, X, Vimeo)
+
+Tidak perlu punya videonya. Kirim saja link-nya, atau balas pesan yang berisi link:
+
+1. Cukup kirim link TikTok/YouTube/Facebook/Instagram/X/Vimeo ke bot → video diunduh (hanya bagian awal, maksimal `maxLinkSeconds`), suara aslinya dipakai, stiker bersuara terkirim.
+2. Mau suaranya dari VN sendiri? Tulis `/stickerwithoutsound` sebelum link-nya — sama seperti video bisu, bot menyimpan videonya lalu menunggu VN/audio kamu.
+
+Fitur ini butuh **yt-dlp** di komputer/server tempat bot jalan (bukan paket npm, harus dipasang sendiri):
+
+```
+# Linux/macOS
+sudo curl -sSL -o /usr/local/bin/yt-dlp https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp
+sudo chmod +x /usr/local/bin/yt-dlp
+# Windows: unduh yt-dlp.exe, taruh di folder bot, lalu ganti YTDLP_BIN=yt-dlp.exe di setelan lingkungan
+```
+
+Kalau `yt-dlp` tidak ada, bot hanya membalas bahwa fitur link butuh yt-dlp; fitur video biasa tetap jalan. Untuk postingan Facebook/Instagram yang perlu login, setel `YTDLP_COOKIES` ke jalur file cookies (`--cookies`) dan `YTDLP_PROXY` bila butuh proxy. Matikan fitur link lewat `"allowLinks": false` di `config.json`.
+
 Kalau ada yang chat nomor bot tanpa perintah, bot membalas sambutan berisi cara pakai. Yang sudah pernah bikin stiker cuma diingatkan sekali sehari, dan bisa membalas STOP kalau tidak mau diingatkan lagi (balas INGATKAN buat menyalakan pengingatnya lagi).
 
 ## Pengaturan
