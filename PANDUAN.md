@@ -60,7 +60,7 @@ Cara mengirim perintahnya:
 
 Aturan mainnya:
 
-1. Durasi video maksimal 6 detik; yang lebih panjang dipotong otomatis jadi 6 detik.
+1. Durasi video maksimal 13 detik (bisa diubah lewat `maxVideoSeconds`); yang lebih panjang dipotong otomatis. Catatan: WhatsApp memutar sekitar 10 detik pertama suara stiker.
 2. Suara mengikuti sisi terpendek: audio yang lebih panjang dari video akan dipotong, audio yang lebih pendek dibiarkan apa adanya dan tidak diulang (loop).
 3. Untuk perintah `/stickerwithoutsound`, VN atau file audio harus dikirim dalam batas waktu 2 menit setelah bot memintanya (batas ini bisa diubah di config).
 4. Bar hitam atau putih di tepi video dipotong otomatis sebelum diproses.
