@@ -58,7 +58,7 @@
 <colgroup><col width="35%"><col width="65%"></colgroup>
 <tr><td>🎬 <strong>Dua command saja</strong></td><td><code>/soundsticker</code> + <code>/stickerwithoutsound</code></td></tr>
 <tr><td>🎙️ <strong>Alur 2 langkah</strong></td><td>Video bisu, bot minta VN atau audio</td></tr>
-<tr><td>✂️ <strong>Sinkron otomatis</strong></td><td>Ikuti yang terpendek, sampai 13 detik</td></tr>
+<tr><td>✂️ <strong>Sinkron otomatis</strong></td><td>Ikuti durasi video, maksimal 20 detik</td></tr>
 <tr><td>🧙 <strong>Wizard 4 langkah</strong></td><td>Setup sekali di terminal, kesimpen</td></tr>
 <tr><td>📟 <strong>Panel terminal live</strong></td><td>Log aktivitas berstempel jam</td></tr>
 <tr><td>📱 <strong>QR atau pairing code</strong></td><td>Sesi tersimpan, langsung konek lagi</td></tr>
@@ -96,7 +96,7 @@ Kirim command sebagai caption video, atau balas video pakai command-nya.
 
 Perlu diketahui:
 
-- Stiker dan suaranya dipotong sesuai batas config (bawaan 13 detik), ngikutin yang paling pendek. WhatsApp memutar sekitar 10 detik pertama suaranya.
+- Durasi stiker mengikuti video, dipotong di batas config (bawaan 20 detik), dan selalu ngikutin sisi yang paling pendek. WhatsApp memutar sekitar 10 detik pertama suaranya.
 - Kirim video sebagai **Dokumen** (lampirkan, lalu pilih Dokumen) supaya WhatsApp tidak mengompresnya dan stiker kamu tetap tajam.
 - Suaranya bunyi pas ikon speaker di stikernya di-tap. Stiker bersuara itu fitur WhatsApp yang lebih baru dan masih digulirkan bertahap, jadi bunyinya jalan di WhatsApp versi terbaru.
 - Chat bot tanpa command, bot membalas dengan sambutan singkat plus cara pakai. Orang yang sudah pernah bikin stiker cuma dapat pengingat satu baris, maksimal sekali sehari. Balas `STOP` buat mematikan pengingat, `INGATKAN` buat menyalakan lagi.

@@ -59,7 +59,7 @@
 <tr><td>🎬 <strong>Two commands, that's it</strong></td><td><code>/soundsticker</code> + <code>/stickerwithoutsound</code></td></tr>
   <tr><td>🔗 <strong>Link in, sticker out</strong></td><td>Send a TikTok/YouTube/Facebook/Instagram link, the video's own sound becomes the sticker</td></tr>
 <tr><td>🎙️ <strong>Two-step flow</strong></td><td>Silent video, the bot asks for a voice note or audio</td></tr>
-<tr><td>✂️ <strong>Smart sync</strong></td><td>Follows the shorter side, up to 13 seconds</td></tr>
+<tr><td>✂️ <strong>Smart sync</strong></td><td>Follows the video, up to 20 seconds</td></tr>
 <tr><td>🧙 <strong>4-step wizard</strong></td><td>One-time setup in the terminal, saved</td></tr>
 <tr><td>📟 <strong>Live terminal panel</strong></td><td>Timestamped activity log</td></tr>
 <tr><td>📱 <strong>QR or pairing code</strong></td><td>Session saved, connects again instantly</td></tr>
@@ -99,7 +99,7 @@ Send the command as the caption of a video, or reply to a video with the command
 
 Good to know:
 
-- The sticker and its sound are trimmed to the configure limit (default 13 s), following whichever is shorter. WhatsApp plays ~10 s of the audio.
+- Duration follows the video, capped at the configured limit (default 20 s), always the shorter side. WhatsApp plays ~10 s of the audio.
 - Send the video as a **Document** (attach, then Document) so WhatsApp does not compress it and your sticker stays sharp.
 - The sound plays when the speaker icon on the sticker is tapped. Sound stickers are a newer WhatsApp feature and are still rolling out, so they play on updated WhatsApp versions.
 - Chat the bot without a command and it replies with a short welcome and the how-to. People who already made a sticker get a one-line reminder instead, at most once a day. Reply `STOP` to mute reminders, `INGATKAN` to turn them back on.
