@@ -15,6 +15,7 @@
  * Copyright 2026 xsrazy.dev - Apache License 2.0
  */
 
+import './lib/net-fix.js';
 import { printBanner } from './lib/banner.js';
 import { Prompt, Screen } from './lib/ui.js';
 import { loadConfig, saveConfig, configExists, sessionExists } from './lib/config.js';
