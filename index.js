@@ -40,14 +40,23 @@ async function main() {
   // No saved session yet: ask how to connect (every run until a session
   // exists). With a session, the bot reconnects on its own.
   let method = 'saved';
-  let phoneNumber = null;
+  let phoneNumber = process.env.CONNECT_PHONE || null;
+  const forced = (process.env.CONNECT_METHOD || '').toLowerCase();
   if (!sessionExists()) {
-    method = await askConnectMethod(prompt, cfg);
-    if (method === null) { prompt.close(); return; }
+    if (forced === 'pairing' || forced === 'qr') {
+      // Headless: no prompts, so the bot can be paired under systemd and
+      // restarted automatically while a code is being typed.
+      method = forced;
+    } else {
+      method = await askConnectMethod(prompt, cfg);
+      if (method === null) { prompt.close(); return; }
+    }
     if (method === 'pairing') {
-      phoneNumber = await askPairingNumber(prompt, cfg);
-      if (phoneNumber === null) { prompt.close(); return; }
-      if (phoneNumber === 'abort') { prompt.close(); process.exit(1); }
+      if (!phoneNumber) {
+        phoneNumber = await askPairingNumber(prompt, cfg);
+        if (phoneNumber === null) { prompt.close(); return; }
+        if (phoneNumber === 'abort') { prompt.close(); process.exit(1); }
+      }
     }
   }
   prompt.close();
